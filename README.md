@@ -18,6 +18,10 @@ The outstanding features of TopoData software are as follows:
 - Historical data can be exported to Excel.
 - HMI Data acquisition and storage models for industry software engineers.
 
+
+Packaged builds are available in appDownload/. Build from source for the version described above.
+
+
 <a id="_Toc222430977"></a>
 # 1 **Installation**
 
@@ -440,6 +444,9 @@ try:
 except Exception as e:
     print(f"error: {e}")
 ```
+
+
+
 
 # 11 **License**
 
