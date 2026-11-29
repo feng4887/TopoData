@@ -19,7 +19,7 @@ The outstanding features of TopoData software are as follows:
 - HMI Data acquisition and storage models for industry software engineers.
 
 
-Packaged builds are available in appDownload/. Build from source for the version described above.
+Packaged builds are available in appDownload/. Build from source for the version described below.
 
 
 <a id="_Toc222430977"></a>
